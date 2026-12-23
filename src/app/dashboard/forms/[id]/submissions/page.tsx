@@ -34,7 +34,6 @@ import {
 import { Line } from 'react-chartjs-2';
 import toast from 'react-hot-toast';
 
-import { Badge } from '@/ui/Badge';
 import { Button } from '@/ui/Button';
 import { PageHeader } from '@/layouts';
 import { Panel } from '@/ui/Panel';
@@ -45,11 +44,9 @@ import { getChartPalette } from '@/lib/charts/palette';
 import {
   copyFormSubmissionsReportLink,
   exportFormSubmissionsCsv,
-  exportFormSubmissionsPdf,
   exportFormSubmissionsXlsx,
   exportStructuredSubmissionsPdf,
   fetchAllFormSubmissions,
-  filterFormSubmissions,
   resolveFormSubmissionEmail,
   resolveFormSubmissionName,
   serializeSubmissionValue,
@@ -706,6 +703,7 @@ function SubmissionsPage() {
             {/* Live Search Input */}
             <div className="relative w-full max-w-md">
               <Search className="absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-(--color-text-tertiary)" />
+              {/* eslint-disable-next-line no-restricted-syntax -- compact inline submissions search input */}
               <input
                 type="text"
                 value={search}

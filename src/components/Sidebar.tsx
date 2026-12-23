@@ -224,6 +224,12 @@ const outreachCommunications: NavGroup = {
   title: 'Outreach & Communications',
   items: [
     {
+      href: '/dashboard/wpc27',
+      label: "WPC '27 Hub",
+      description: 'Registrants, links & campaigns',
+      icon: Sparkles,
+    },
+    {
       href: '/dashboard/email-marketing',
       label: 'Email Campaigns',
       description: 'Targeted broadcasts',

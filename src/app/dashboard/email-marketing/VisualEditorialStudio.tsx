@@ -1,12 +1,11 @@
 'use client';
+/* eslint-disable no-restricted-syntax -- editorial studio uses compact inline token-styled inputs and hidden file inputs */
 
 import { useRef, useState } from 'react';
 import {
   ArrowDown,
   ArrowUp,
   Copy,
-  Image as ImageIcon,
-  Loader2,
   Palette,
   Plus,
   Sparkles,
@@ -132,7 +131,6 @@ export function VisualEditorialStudio({ config, onChange }: Props) {
   return (
     <div className={styles.visualBuilder}>
       {/* Hidden file input for story picture uploads */}
-      {/* eslint-disable-next-line no-restricted-syntax */}
       <input ref={fileInputRef} type="file" accept="image/*" hidden onChange={handleFileSelected} />
 
       {/* 1. Header & Theme Setup */}

@@ -11,6 +11,7 @@ import type { AuthRole } from '@/lib/authRole';
  */
 export const ADMIN_ONLY_PREFIXES = [
   '/dashboard/event',
+  '/dashboard/wpc27',
   '/dashboard/reels',
   '/dashboard/testimonials',
   '/dashboard/forms',
