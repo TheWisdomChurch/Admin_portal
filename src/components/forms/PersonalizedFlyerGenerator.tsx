@@ -129,7 +129,7 @@ export function PersonalizedFlyerGenerator({
   const [eventDate, setEventDate] = useState(initialEventDate || '');
   const [attendeeName, setAttendeeName] = useState(initialAttendeeName);
   const [badgeText, setBadgeText] = useState(badgeSettings?.badgeText || 'I Will Be Attending');
-  const [venueText, setVenueText] = useState('Wisdom Church · Live & In-Person');
+  const [venueText] = useState('Wisdom Church · Live & In-Person');
 
   useEffect(() => {
     if (initialAttendeeName) {
@@ -924,6 +924,7 @@ export function PersonalizedFlyerGenerator({
       setIsGenerating(false);
     }
   }, [
+    drawThemeBackground,
     activeFlyerUrl,
     selectedTheme,
     photoSrc,
@@ -932,9 +933,6 @@ export function PersonalizedFlyerGenerator({
     badgeStyle,
     badgeText,
     attendeeName,
-    eventName,
-    eventDate,
-    venueText,
   ]);
 
   useEffect(() => {

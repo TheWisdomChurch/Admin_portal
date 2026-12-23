@@ -429,6 +429,17 @@ function EmailMarketingPage() {
   const [formTotalPages, setFormTotalPages] = useState(1);
   const [history, setHistory] = useState<AdminEmailDeliveryHistoryItem[]>([]);
   const [selectedFormIds, setSelectedFormIds] = useState<string[]>([]);
+
+  // Support deep-linking from WPC '27 Hub (?formId=...) to pre-select an audience
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const preselectedFormId = new URLSearchParams(window.location.search).get('formId');
+    if (preselectedFormId) {
+      setSelectedFormIds((current) =>
+        current.includes(preselectedFormId) ? current : [...current, preselectedFormId]
+      );
+    }
+  }, []);
   const [selectedAudienceTypes, setSelectedAudienceTypes] = useState<DirectoryAudience[]>([]);
   const [preview, setPreview] = useState<AdminEmailAudiencePreview | null>(null);
 
