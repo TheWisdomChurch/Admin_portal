@@ -923,8 +923,8 @@ export function PersonalizedFlyerGenerator({
     } finally {
       setIsGenerating(false);
     }
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [
-    drawThemeBackground,
     activeFlyerUrl,
     selectedTheme,
     photoSrc,
@@ -933,6 +933,9 @@ export function PersonalizedFlyerGenerator({
     badgeStyle,
     badgeText,
     attendeeName,
+    eventName,
+    eventDate,
+    venueText,
   ]);
 
   useEffect(() => {
