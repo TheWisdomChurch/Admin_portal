@@ -58,6 +58,7 @@ ARG NEXT_PUBLIC_API_BASE_URL
 ARG NEXT_PUBLIC_API_PROXY
 ARG NEXT_PUBLIC_FRONTEND_URL=https://wisdomchurchhq.org
 ARG APP_ADMIN_PORTAL_URL
+ARG NEXT_PUBLIC_WPC_WEB_URL
 
 # Public values are intentionally non-secret build configuration. Browser API
 # traffic uses the same-origin BFF by default; API_INTERNAL_URL is runtime-only.
@@ -67,6 +68,7 @@ ENV NEXT_PUBLIC_API_BASE_URL=${NEXT_PUBLIC_API_BASE_URL:-${NEXT_PUBLIC_API_URL:-
 ENV NEXT_PUBLIC_API_PROXY=${NEXT_PUBLIC_API_PROXY:-true}
 ENV NEXT_PUBLIC_FRONTEND_URL=${NEXT_PUBLIC_FRONTEND_URL:-https://wisdomchurchhq.org}
 ENV APP_ADMIN_PORTAL_URL=${APP_ADMIN_PORTAL_URL:-https://admin-portalwisdomchurch.org}
+ENV NEXT_PUBLIC_WPC_WEB_URL=${NEXT_PUBLIC_WPC_WEB_URL:-https://wpc27.wisdomchurchhq.org}
 
 COPY --from=deps /app/node_modules ./node_modules
 COPY . .
